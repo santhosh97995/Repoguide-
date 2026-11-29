@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #080B12;
+  color: #F8FAFC;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+.rg-card {
+  background-color: #161D2B;
+  border: 1px solid #1E293B;
+}
